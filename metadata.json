@@ -1,0 +1,5 @@
+{
+  "name": "SecureExam - Academic Integrity System",
+  "description": "A secure online examination platform with automated integrity enforcement, MCQ evaluation, and examiner reporting.",
+  "requestFramePermissions": []
+}
